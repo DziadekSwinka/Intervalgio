@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intervalingo.ListenPage"
+             BackgroundColor="#F7F2EA"
+             Title="Odsłuch">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22"
+                             Spacing="12">
+            <Label Text="Odsłuch interwałów"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#18202A" />
+
+            <Label Text="Kliknij interwał, żeby usłyszeć jak brzmi."
+                   FontSize="17"
+                   TextColor="#52606D" />
+
+            <Label x:Name="InfoLabel"
+                   Text="Dźwięk bazowy: C4"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="#D8914B" />
+
+            <VerticalStackLayout x:Name="IntervalButtons"
+                                 Spacing="6" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

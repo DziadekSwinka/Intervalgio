@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intervalingo.MainPage"
+             BackgroundColor="#F7F2EA"
+             Title="Intervalingo">
+
+    <Grid RowDefinitions="Auto,*,Auto"
+          Padding="22"
+          RowSpacing="18">
+
+        <VerticalStackLayout Spacing="8">
+            <Label Text="Intervalingo"
+                   FontSize="34"
+                   FontAttributes="Bold"
+                   TextColor="#18202A" />
+
+            <Label Text="Rozpoznaj interwal po dwoch dzwiekach"
+                   FontSize="17"
+                   TextColor="#52606D" />
+        </VerticalStackLayout>
+
+        <ScrollView x:Name="GameView"
+                    Grid.Row="1">
+            <VerticalStackLayout Spacing="20">
+                <Border Stroke="#DED6CA"
+                        StrokeThickness="1"
+                        BackgroundColor="#FFFDF8"
+                        Padding="18"
+                        StrokeShape="RoundRectangle 8">
+                    <VerticalStackLayout Spacing="14">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label x:Name="RoundLabel"
+                                   Text="Pytanie 1"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="#18202A" />
+
+                            <Label x:Name="ScoreLabel"
+                                   Grid.Column="1"
+                                   Text="Punkty: 0"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="#2F6F5E" />
+                        </Grid>
+
+                        <Label x:Name="ChancesLabel"
+                               Text="♥ ♥ ♥"
+                               FontSize="24"
+                               FontAttributes="Bold"
+                               TextColor="#9D3F2F" />
+
+                        <Label x:Name="PromptLabel"
+                               Text="Posluchaj dwoch dzwiekow i wybierz interwal."
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#18202A" />
+
+                        <Label x:Name="LevelLabel"
+                               Text="Poziom 1"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#D8914B" />
+
+                        <Label x:Name="UnlockLabel"
+                               Text="Kolejne interwaly odblokowuja sie po kilku odpowiedziach."
+                               FontSize="14"
+                               TextColor="#52606D" />
+
+                        <ProgressBar x:Name="ProgressToNextLevel"
+                                     Progress="0"
+                                     ProgressColor="#D8914B"
+                                     BackgroundColor="#DED6CA" />
+
+                        <Button x:Name="PlayButton"
+                                Text="Zagraj ponownie"
+                                Clicked="OnPlayClicked"
+                                BackgroundColor="#2F6F5E"
+                                TextColor="White"
+                                CornerRadius="8"
+                                HeightRequest="48" />
+
+                        <Label x:Name="FeedbackLabel"
+                               Text=""
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#52606D" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <Label Text="Wybierz odpowiedz"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       TextColor="#52606D" />
+
+                <FlexLayout x:Name="AnswerOptions"
+                            Direction="Row"
+                            Wrap="Wrap"
+                            AlignItems="Stretch"
+                            JustifyContent="Start"
+                            AlignContent="Start" />
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Border x:Name="GameOverView"
+                Grid.Row="1"
+                IsVisible="False"
+                Stroke="#DED6CA"
+                StrokeThickness="1"
+                BackgroundColor="#FFFDF8"
+                Padding="22"
+                StrokeShape="RoundRectangle 8">
+            <VerticalStackLayout Spacing="16"
+                                 VerticalOptions="Center">
+                <Label Text="Koniec gry"
+                       FontSize="30"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="#18202A" />
+
+                <Label x:Name="FinalScoreLabel"
+                       Text="Wynik: 0"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="#2F6F5E" />
+
+                <Label Text="Straciles wszystkie szanse."
+                       FontSize="16"
+                       HorizontalTextAlignment="Center"
+                       TextColor="#52606D" />
+
+                <Button Text="Zagraj od nowa"
+                        Clicked="OnResetClicked"
+                        BackgroundColor="#D8914B"
+                        TextColor="White"
+                        CornerRadius="8"
+                        HeightRequest="48" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Button x:Name="NextButton"
+                Grid.Row="2"
+                Text="Nowa runda"
+                Clicked="OnNextClicked"
+                BackgroundColor="#D8914B"
+                TextColor="White"
+                CornerRadius="8"
+                HeightRequest="50" />
+    </Grid>
+</ContentPage>

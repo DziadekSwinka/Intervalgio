@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\simplesoundplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:simplesoundplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\intervalanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:intervalanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\listenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:listenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|c:\\users\\jakub\\desktop\\intervalingo\\platforms\\tizen\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7CACB0C-A6EE-4FBC-A429-40246D5A975D}|Intervalingo.csproj|solutionrelative:platforms\\tizen\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:52:09.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListenPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\ListenPage.xaml",
+              "RelativeDocumentMoniker": "ListenPage.xaml",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\ListenPage.xaml",
+              "RelativeToolTip": "ListenPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T12:51:36.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IntervalAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\IntervalAnswer.cs",
+              "RelativeDocumentMoniker": "IntervalAnswer.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\IntervalAnswer.cs",
+              "RelativeToolTip": "IntervalAnswer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T12:51:09.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-31T11:55:03.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAFgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T12:33:59.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\Platforms\\Tizen\\Main.cs",
+              "RelativeDocumentMoniker": "Platforms\\Tizen\\Main.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\Platforms\\Tizen\\Main.cs",
+              "RelativeToolTip": "Platforms\\Tizen\\Main.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:46:27.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T11:34:15.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T11:34:13.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:34:08.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SimpleSoundPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\SimpleSoundPlayer.cs",
+              "RelativeDocumentMoniker": "SimpleSoundPlayer.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Intervalingo\\SimpleSoundPlayer.cs",
+              "RelativeToolTip": "SimpleSoundPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:33:53.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
